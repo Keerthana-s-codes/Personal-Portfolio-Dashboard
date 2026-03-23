@@ -1,0 +1,24 @@
+import{j as e}from"./index-BCECRsVY.js";import{w as l}from"./withFadeIn-oKjFKSJ-.js";import{B as c}from"./Button-Y4iI7awf.js";const r="_profile_h2t85_1",h="_section_h2t85_7",m="_sectionTitle_h2t85_11",d="_aboutCard_h2t85_18",p="_bio_h2t85_26",u="_socialLinks_h2t85_32",b="_list_h2t85_52",g="_skillsGrid_h2t85_67",S="_skillTag_h2t85_73",k="_timeline_h2t85_82",_="_timelineItem_h2t85_88",T="_company_h2t85_100",y="_period_h2t85_105",t={profile:r,section:h,sectionTitle:m,aboutCard:d,bio:p,socialLinks:u,list:b,skillsGrid:g,skillTag:S,timeline:k,timelineItem:_,company:T,period:y},f=["Java","Python","HTML","CSS","JavaScript","TypeScript","React","MySQL","Git","Data Structures","Algorithms","OOPS"],x=[{degree:"B.E. Computer Science and Engineering",institution:"Sambhram Institute of Technology, Bangalore (VTU)",year:"2022 - 2026, CGPA: 8.5"},{degree:"Pre-University Education",institution:"Jindal Girls PU College, Bangalore",year:"2020 - 2022, 90%"},{degree:"High School",institution:"Ebenezer St Thomas School, Nelamangala",year:""}],C=["540-hour Application Developer (Web/Mobile) - NCVET PMKVY","MySQL, Core Java21, HTML5, CSS3, JavaScript - Rooman Technologies","Python Fundamentals - Great Learning Academy","Blockchain Bootcamp - IDS Inc. & Bharat Blockchain Network"],j=["3rd Prize at HACK-A-IDEA, Atria Institute of Technology","Internship offer from P4U Health Care (TechVritti 24-hour hackathon)","Participated in SAP HackFest 2025, HACK-FEST, TJ-HackIT"];function v(){const o=()=>{const i=`KEERTHANA S
++91-8971170206 | keerthanas1824@gmail.com
+
+LinkedIn: https://www.linkedin.com/in/keerthana-s-b0540b279
+GitHub: https://github.com/Keerthana-s-codes
+LeetCode: https://leetcode.com/u/Keerthanacodes/
+
+CAREER OBJECTIVE
+To obtain a challenging position in a dynamic organization where I can utilize my technical skills, problem-solving abilities, and passion for software development.
+
+EDUCATION
+• B.E. CSE - Sambhram Institute of Technology, Bangalore (VTU) | 2022-2026 | CGPA: 8.5
+• Pre-University - Jindal Girls PU College, Bangalore | 90%
+
+TECHNICAL SKILLS
+Programming: Java, Python | Web: HTML, CSS, JavaScript | Database: MySQL
+Tools: Eclipse IDE, VS Code, Git/GitHub, MySQL Workbench
+
+PROJECTS
+• Medureon - Healthcare + Hospital efficiency platform (TypeScript)
+• Banking Management System - Java, JDBC, MySQL
+• Virtual Dressing Room - AI-powered try-on (Python, ML, AR)
+• Student Productivity Tracker - React task management app
+• Smart Student Utility Web App - Multi-feature student utilities`,a=new Blob([i],{type:"text/plain"}),s=URL.createObjectURL(a),n=document.createElement("a");n.href=s,n.download="Keerthana-S-Resume.txt",n.click(),URL.revokeObjectURL(s)};return e.jsxs("div",{className:t.profile,children:[e.jsxs("section",{className:t.section,children:[e.jsx("h2",{className:t.sectionTitle,children:"About Me"}),e.jsxs("div",{className:t.aboutCard,children:[e.jsx("p",{className:t.bio,children:"I'm Keerthana.S, a Final Year B.Tech student in Computer Science at Sambhram Institute of Technology, Bangalore. I'm passionate about software development, data analytics, and solving complex problems. A proactive learner who believes in continuous improvement, I've participated in multiple hackathons including Smart India Hackathon and secured 3rd prize at HACK-A-IDEA. Open to internships and full-time opportunities."}),e.jsxs("div",{className:t.socialLinks,children:[e.jsx("a",{href:"https://www.linkedin.com/in/keerthana-s-b0540b279",target:"_blank",rel:"noopener noreferrer","aria-label":"LinkedIn",children:"LinkedIn"}),e.jsx("a",{href:"https://github.com/Keerthana-s-codes",target:"_blank",rel:"noopener noreferrer","aria-label":"GitHub",children:"GitHub"}),e.jsx("a",{href:"https://leetcode.com/u/Keerthanacodes/",target:"_blank",rel:"noopener noreferrer","aria-label":"LeetCode",children:"LeetCode"})]}),e.jsx(c,{variant:"primary",size:"medium",onClick:o,children:"📄 Download Resume"})]})]}),e.jsxs("section",{className:t.section,children:[e.jsx("h2",{className:t.sectionTitle,children:"Technical Skills"}),e.jsx("div",{className:t.skillsGrid,children:f.map((i,a)=>e.jsx("span",{className:t.skillTag,children:i},a))})]}),e.jsxs("section",{className:t.section,children:[e.jsx("h2",{className:t.sectionTitle,children:"Education"}),e.jsx("div",{className:t.timeline,children:x.map((i,a)=>e.jsxs("div",{className:t.timelineItem,children:[e.jsx("h3",{children:i.degree}),e.jsx("p",{className:t.company,children:i.institution}),i.year&&e.jsx("p",{className:t.period,children:i.year})]},a))})]}),e.jsxs("section",{className:t.section,children:[e.jsx("h2",{className:t.sectionTitle,children:"Certifications"}),e.jsx("ul",{className:t.list,children:C.map((i,a)=>e.jsx("li",{children:i},a))})]}),e.jsxs("section",{className:t.section,children:[e.jsx("h2",{className:t.sectionTitle,children:"Achievements"}),e.jsx("ul",{className:t.list,children:j.map((i,a)=>e.jsx("li",{children:i},a))})]})]})}const A=l(v);export{A as default};
